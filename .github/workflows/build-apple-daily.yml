@@ -2,8 +2,7 @@ name: CI (apple - daily)
 
 on:
   workflow_dispatch: # allows manual triggering
-  schedule:
-    - cron: '0 0 * * *'
+  # schedule removed: forks run no CI (ADR 0011 in cleanup-27b)
 
 cache-mode: none
 permissions:
